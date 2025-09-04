@@ -1,0 +1,33 @@
+img {
+    width: 30px;
+    height: 20px;
+}
+
+h2 {
+    background-color: rgb(225, 220, 220);
+}
+
+h2{
+    color: teal;
+}
+
+table {
+    border: 1px solid;
+    border-collapse: collapse;
+    width: 75%;
+}
+
+th{
+    border-bottom: 1px solid;
+    background-color: turquoise;
+    color: #fff;
+}
+
+tr:hover {
+    background-color: red;
+    color: #fff;
+}
+
+td:nth-child(n+3):nth-child(-n+11) {
+    text-align:center;
+}
